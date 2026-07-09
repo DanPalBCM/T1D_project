@@ -1,3 +1,5 @@
+> ⚠️ **ARCHIVED / LEGACY.** This repository has been superseded and merged into **[clinical-diabetes-t1d-t2d](https://github.com/DanPalBCM/clinical-diabetes-t1d-t2d)**. It is kept read-only for historical reference. Do not use for new work.
+
 # T1D project
 
 Early Type 1 diabetes scripts. See clinical-diabetes-t1d-t2d.
